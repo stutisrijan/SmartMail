@@ -1,0 +1,86 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  background: #f1f3f6;
+  color: #333;
+}
+
+header {
+  background: #ffffff;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+header h2 {
+  margin: 0;
+  color: #1a73e8;
+}
+
+.controls select,
+.controls input,
+.controls button {
+  padding: 7px 10px;
+  margin-left: 6px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.controls button {
+  background: #1a73e8;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #1558b0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+.email {
+  background: #fff;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  transition: box-shadow 0.2s;
+}
+
+.email:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.from {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.subject {
+  color: #555;
+  font-size: 14px;
+}
+
+.date {
+  font-size: 12px;
+  color: #888;
+  margin-top: 4px;
+}
+
+#customDates {
+  display: none;
+}
+
+#loader {
+  text-align: center;
+  padding: 30px;
+  font-weight: 600;
+  color: #555;
+}
